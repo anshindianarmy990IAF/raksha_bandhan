@@ -1,0 +1,592 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 18px;
+
+    font-family: Georgia, serif;
+
+    color: #5b2148;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f5,
+            #fff8e7
+        );
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   CELEBRATION CANVAS
+========================================= */
+
+#celebrationCanvas {
+
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    pointer-events: none;
+
+    z-index: 100;
+}
+
+
+/* =========================================
+   MAIN CARD
+========================================= */
+
+.page {
+
+    width: min(600px, 100%);
+
+    min-height: auto;
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 30px 25px;
+
+    text-align: center;
+
+    background:
+        rgba(255, 255, 255, 0.88);
+
+    border:
+        2px solid #f2c6d9;
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 15px 45px
+        rgba(141, 59, 99, 0.15);
+}
+
+
+/* =========================================
+   INNER BORDER
+========================================= */
+
+.page::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 14px;
+
+    border:
+        2px solid #f2c6d9;
+
+    border-radius: 22px;
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   SCREEN
+========================================= */
+
+.screen {
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   FLOWER
+========================================= */
+
+.flower {
+
+    position: relative;
+
+    display: inline-block;
+
+    font-size: 68px;
+
+    margin-top: 0;
+
+    animation:
+        flowerRotate 5s linear infinite;
+}
+
+
+@keyframes flowerRotate {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+.small-flower {
+
+    font-size: 48px;
+
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+h1 {
+
+    position: relative;
+
+    margin-top: 8px;
+
+    font-size: clamp(25px, 6vw, 40px);
+
+    letter-spacing: 1px;
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================
+   MEMORY TITLE
+========================================= */
+
+h2 {
+
+    position: relative;
+
+    margin-top: 10px;
+
+    font-size: clamp(25px, 6vw, 34px);
+
+}
+
+
+/* =========================================
+   FRONT PHOTO
+========================================= */
+
+.front-photo {
+
+    position: relative;
+
+    width: 240px;
+
+    height: 150px;
+
+    margin:
+        18px auto
+        12px;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    border:
+        2px solid #d98aae;
+
+    background:
+        #fff7fb;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+.front-photo img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* =========================================
+   FRONT TEXT
+========================================= */
+
+.front-text {
+
+    position: relative;
+
+    max-width: 480px;
+
+    margin:
+        10px auto
+        18px;
+
+    font-size: 18px;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================
+   MAIN BUTTON
+========================================= */
+
+.main-button {
+
+    position: relative;
+
+    border: none;
+
+    border-radius: 999px;
+
+    padding:
+        13px
+        26px;
+
+    font-size: 15px;
+
+    font-family: Arial, sans-serif;
+
+    color: white;
+
+    background:
+        #a83e72;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 20px
+        rgba(168, 62, 114, 0.22);
+
+    transition:
+        0.2s ease;
+}
+
+
+.main-button:hover {
+
+    transform:
+        translateY(-2px);
+
+}
+
+
+/* =========================================
+   HIDDEN
+========================================= */
+
+.hidden {
+
+    display: none !important;
+}
+
+
+/* =========================================
+   MEMORY INTRO
+========================================= */
+
+.memory-intro {
+
+    position: relative;
+
+    max-width: 500px;
+
+    margin:
+        12px auto
+        18px;
+
+    font-size: 17px;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================
+   COLLAGE
+========================================= */
+
+.collage-page {
+
+    position: relative;
+
+    max-width: 500px;
+
+    margin:
+        12px auto
+        15px;
+}
+
+
+/* =========================================
+   COLLAGE LABEL
+========================================= */
+
+.collage-label {
+
+    margin-bottom: 10px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    color: #a83e72;
+}
+
+
+/* =========================================
+   PHOTO GRID
+========================================= */
+
+.photo-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 10px;
+}
+
+
+/* =========================================
+   PHOTO BOX
+========================================= */
+
+.photo-box {
+
+    position: relative;
+
+    aspect-ratio: 1 / 1;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 17px;
+
+    border:
+        2px solid #d98aae;
+
+    background:
+        #fff7fb;
+}
+
+
+/* =========================================
+   PHOTO
+========================================= */
+
+.photo-box img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navigation {
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.navigation-button {
+
+    border:
+        1px solid #d98aae;
+
+    border-radius: 999px;
+
+    padding:
+        12px
+        20px;
+
+    background:
+        white;
+
+    color:
+        #a83e72;
+
+    font-family:
+        Arial, sans-serif;
+
+    font-size:
+        14px;
+
+    cursor:
+        pointer;
+
+    transition:
+        0.2s ease;
+}
+
+
+.navigation-button:hover {
+
+    transform:
+        translateY(-2px);
+}
+
+
+/* =========================================
+   FINAL MESSAGE
+========================================= */
+
+.final-message {
+
+    position: relative;
+
+    max-width: 500px;
+
+    margin:
+        22px auto;
+
+    font-size:
+        19px;
+
+    line-height:
+        1.7;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+    body {
+
+        padding:
+            8px;
+    }
+
+
+    .page {
+
+        padding:
+            25px 15px;
+
+        border-radius:
+            24px;
+    }
+
+
+    .page::before {
+
+        inset:
+            10px;
+
+        border-radius:
+            18px;
+    }
+
+
+    .flower {
+
+        font-size:
+            58px;
+    }
+
+
+    h1 {
+
+        font-size:
+            24px;
+
+        letter-spacing:
+            0.5px;
+    }
+
+
+    .front-photo {
+
+        width:
+            210px;
+
+        height:
+            135px;
+    }
+
+
+    .front-text {
+
+        font-size:
+            16px;
+    }
+
+
+    .memory-intro {
+
+        font-size:
+            15px;
+    }
+
+}

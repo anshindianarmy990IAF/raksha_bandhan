@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Raksha Bandhan ❤️</title>
+
+    <link rel="stylesheet" href="final0.css">
+    <link rel="stylesheet" href="final0.js"
+</head>
+
+<body>
+
+    <!-- CELEBRATION EFFECT -->
+    <canvas id="celebrationCanvas"></canvas>
+
+
+    <div class="page">
+
+        <!-- =====================================
+             FRONT PAGE
+        ====================================== -->
+
+        <section id="openingPage" class="screen">
+
+            <div class="flower">
+                🪷
+            </div>
+
+            <h1>
+                HAPPY RAKSHA BANDHAN
+            </h1>
+
+
+            <!-- FRONT PAGE PHOTO -->
+
+            <div class="front-photo">
+                <img
+                    id="frontPhoto"
+                    src="image1.png"
+                    alt="Our Memory"
+                >
+
+            </div>
+
+
+
+
+            <p class="front-text">
+                Come, let's refresh some of our beautiful old memories.
+            </p>
+
+
+            <button
+                class="main-button"
+                onclick="openMemories()"
+            >
+                OPEN YOUR SURPRISE ✨
+            </button>
+
+        </section>
+
+
+
+        <!-- =====================================
+             MEMORY PAGE
+        ====================================== -->
+
+        <section
+            id="memoryPage"
+            class="screen hidden"
+        >
+
+            <div class="flower small-flower">
+                🪷
+            </div>
+
+
+            <h2>
+                LET'S REVISIT OUR MEMORIES ❤️
+            </h2>
+
+
+            <p class="memory-intro">
+                Come, let's refresh our beautiful memories
+                from the past 13 years, from the very beginning
+                until today.
+            </p>
+
+
+            <!-- =================================
+                 COLLAGE 1
+            ================================== -->
+
+            <div
+                class="collage-page"
+                id="collage1"
+            >
+
+                <div class="collage-label">
+                    MEMORY 01
+                </div>
+
+                <div class="photo-grid">
+
+                    <div class="photo-box">
+                        <img
+                            id="photo1"
+                            src="image2.png"
+                            alt="Memory 1"
+                        >
+                    </div>
+
+                    <div class="photo-box">
+                        <img
+                            id="photo2"
+                            src="image 3.png"
+                            alt="Memory 2"
+                        >
+                    </div>
+
+                    <div class="photo-box">
+                       
+                        <img
+                            id="photo3"
+                            src="image 4.png"
+                            alt="Memory 3"
+                        >
+                    </div>
+
+                    <div class="photo-box">
+                        
+                        <img
+                            id="photo4"
+                            src="image 5.png"
+                            alt="Memory 4"
+                        >
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 COLLAGE 2
+            ================================== -->
+
+            <div
+                class="collage-page hidden"
+                id="collage2"
+            >
+
+                <div class="collage-label">
+                    MEMORY 02
+                </div>
+
+                <div class="photo-grid">
+
+                    <div class="photo-box">
+                        
+                        <img
+                            id="photo5"
+                            src="iamge 6.png"
+                            alt="Memory 5"
+                        >
+                    </div>
+
+                    <div class="photo-box">
+                       
+                        <img
+                            id="photo6"
+                            src="image 7.png"
+                            alt="Memory 6"
+                        >
+                    </div>
+
+                    <div class="photo-box">
+                      
+                        <img
+                            id="photo7"
+                            src="image 8.png"
+                            alt="Memory 7"
+                        >
+                    </div>
+
+                    <div class="photo-box">
+                      
+                        <img
+                            id="photo8"
+                            src="image 9.png"
+                            alt="Memory 8"
+                        >
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 COLLAGE 3
+            ================================== -->
+
+            <div
+                class="collage-page hidden"
+                id="collage3"
+            >
+
+                <div class="collage-label">
+                    MEMORY 03
+                </div>
+
+                <div class="photo-grid">
+
+                    <div class="photo-box">
+                     
+                        <img
+                            id="photo9"
+                            src="image 10.png"
+                            alt="Memory 9"
+                        >
+                    </div>
+
+                    <div class="photo-box">
+                        
+                        <img
+                            id="photo10"
+                            src="image 11.png"
+                            alt="Memory 10"
+                        >
+                    </div>
+
+                    <div class="photo-box">
+                        
+                        <img
+                            id="photo11"
+                            src="image 12.png"
+                            alt="Memory 11"
+                        >
+                    </div>
+
+                    <div class="photo-box">
+                        
+                        <img
+                            id="photo12"
+                            src="image 13.png"
+                            alt="Memory 12"
+                        >
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 NAVIGATION
+            ================================== -->
+
+            <div class="navigation">
+
+                <button
+                    id="backButton"
+                    class="navigation-button"
+                    onclick="previousCollage()"
+                >
+                    ← BACK
+                </button>
+
+
+                <button
+                    id="nextButton"
+                    class="main-button"
+                    onclick="nextCollage()"
+                >
+                    NEXT →
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             FINAL PAGE
+        ====================================== -->
+
+        <section
+            id="finalPage"
+            class="screen hidden"
+        >
+
+            <div class="flower">
+                🪷
+            </div>
+
+            <h2>
+                A LITTLE MESSAGE FOR YOU ❤️
+            </h2>
+
+            <p class="final-message">
+                No matter how much we fight, tease each other,
+                or annoy each other — you will always be one of
+                the most special people in my life. ❤️
+
+                U are the one who keeps my secrates. It shold 
+                be wrong if I say that u are the most special
+                in my life, in real YOUR ARE MY LIFE. 
+            </p>
+
+        <P class="final-message">
+            THANKYOU TO COME AND BECOME MY LIFE
+        </P>
+
+            <p class="final-message">
+                Happy Raksha Bandhan, Sis! 🌸
+            </p>
+            <p class="final-message">
+                LOVE YOU AANYA ❤️❤️
+            </p>
+
+        </section>
+
+    </div>
+
+    
+
+
+    <!-- CONNECT JAVASCRIPT -->
+
+    <script src="final0.js"></script>
+
+</body>
+
+</html>
